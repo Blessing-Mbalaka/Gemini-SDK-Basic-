@@ -1,0 +1,25 @@
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.csproj.AssemblyReference.cache
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.AssemblyInfoInputs.cache
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.AssemblyInfo.cs
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.csproj.CoreCompileInputs.cache
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\GeminiSDK Practice.exe
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\GeminiSDK Practice.deps.json
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\GeminiSDK Practice.runtimeconfig.json
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\GeminiSDK Practice.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\GeminiSDK Practice.pdb
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\Google.Apis.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\Google.Apis.Auth.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\Google.Apis.Core.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\Google.GenAI.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\System.Management.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\bin\Debug\net10.0\runtimes\win\lib\net7.0\System.Management.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSD.E67087EB.Up2Date
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\refint\GeminiSDK Practice.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.pdb
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.genruntimeconfig.cache
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\ref\GeminiSDK Practice.dll
