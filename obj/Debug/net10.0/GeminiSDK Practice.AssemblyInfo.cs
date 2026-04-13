@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeminiSDK Practice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aaa3033735b0e4116fad9bf7cc8c18fd2d4284af")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeminiSDK Practice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeminiSDK Practice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

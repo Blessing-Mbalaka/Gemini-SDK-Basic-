@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\bjmba\\source\\repos\\GeminiSDK Practice\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8CEAACF8-30B4-441E-B04D-3070498992F8}|GeminiSDK Practice.csproj|c:\\users\\bjmba\\source\\repos\\geminisdk practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CEAACF8-30B4-441E-B04D-3070498992F8}|GeminiSDK Practice.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B56AB1D1-28AA-B3CD-509C-795A18BCFAFC}|GeminiSDK Practice.csproj|c:\\users\\bjmba\\source\\repos\\geminisdk practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B56AB1D1-28AA-B3CD-509C-795A18BCFAFC}|GeminiSDK Practice.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CEAACF8-30B4-441E-B04D-3070498992F8}|GeminiSDK Practice.csproj|c:\\users\\bjmba\\source\\repos\\geminisdk practice\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{8CEAACF8-30B4-441E-B04D-3070498992F8}|GeminiSDK Practice.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{B56AB1D1-28AA-B3CD-509C-795A18BCFAFC}|GeminiSDK Practice.csproj|c:\\users\\bjmba\\source\\repos\\geminisdk practice\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{B56AB1D1-28AA-B3CD-509C-795A18BCFAFC}|GeminiSDK Practice.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "ReadMe.md",
               "ToolTip": "C:\\Users\\bjmba\\source\\repos\\GeminiSDK Practice\\ReadMe.md",
               "RelativeToolTip": "ReadMe.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
               "WhenOpened": "2026-04-13T06:54:11.817Z",
               "EditorCaption": ""
@@ -41,7 +41,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\bjmba\\source\\repos\\GeminiSDK Practice\\Program.cs*",
               "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBgAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-13T06:53:41.799Z",
               "EditorCaption": ""

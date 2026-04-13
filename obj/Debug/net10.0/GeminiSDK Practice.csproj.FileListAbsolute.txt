@@ -23,3 +23,4 @@ C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\refint\GeminiSD
 C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.pdb
 C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.genruntimeconfig.cache
 C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\ref\GeminiSDK Practice.dll
+C:\Users\bjmba\source\repos\GeminiSDK Practice\obj\Debug\net10.0\GeminiSDK Practice.sourcelink.json
